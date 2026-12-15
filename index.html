@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cat World</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #fff8f0;
+            color: #44352d;
+        }
+
+        header {
+            background-color: #d99b72;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #f2c6a5;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #44352d;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+            background-color: #ffe6d1;
+        }
+
+        .hero h2 {
+            font-size: 35px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+        }
+
+        .container {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .cats {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .cat-card {
+            background-color: white;
+            width: 260px;
+            padding: 15px;
+            border-radius: 15px;
+            box-shadow: 0 3px 10px #00000015;
+        }
+
+        .cat-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .cat-card h3 {
+            margin: 15px 0 10px;
+            color: #bd7953;
+        }
+
+        .cat-card p {
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        .about {
+            background-color: #ffe6d1;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .about p {
+            max-width: 600px;
+            margin: 15px auto;
+            line-height: 1.7;
+        }
+
+        footer {
+            background-color: #d99b72;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>🐱 CAT WORLD</h1>
+        <p>Everything About Our Furry Friends</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#cats">Cat Breeds</a>
+        <a href="#about">About Cats</a>
+    </nav>
+
+    <section class="hero" id="home">
+        <h2>Welcome to Cat World!</h2>
+        <p>Discover different cat breeds and learn more about these adorable animals.</p>
+    </section>
+
+    <section class="container" id="cats">
+        <h2>Popular Cat Breeds</h2>
+
+        <div class="cats">
+
+            <div class="cat-card">
+                <img src="https://cdn2.thecatapi.com/images/0XYvRd7oD.jpg" alt="Bengal Cat">
+                <h3>Bengal Cat</h3>
+                <p>Bengal cats are energetic, playful, and known for their beautiful spotted coats.</p>
+            </div>
+
+            <div class="cat-card">
+                <img src="https://cdn2.thecatapi.com/images/MTY3ODIyMQ.jpg" alt="Persian Cat">
+                <h3>Persian Cat</h3>
+                <p>Persian cats have long fluffy fur, round faces, and a calm personality.</p>
+            </div>
+
+            <div class="cat-card">
+                <img src="https://cdn2.thecatapi.com/images/O3btzLlsO.png" alt="Siamese Cat">
+                <h3>Siamese Cat</h3>
+                <p>Siamese cats are social, intelligent, and famous for their blue eyes.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>Why We Love Cats ❤️</h2>
+        <p>
+            Cats are wonderful companions. They are playful, curious,
+            independent, and sometimes funny. Whether they are sleeping,
+            playing, or simply relaxing, cats make our lives happier.
+        </p>
+    </section>
+
+    <footer>
+        <p>© 2026 Cat World | Made with ❤️ for Cat Lovers</p>
+    </footer>
+
+</body>
+</html>
